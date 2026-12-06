@@ -26,6 +26,10 @@ The system will also allow importing and exporting inventory data. This will all
 
 The app will feature a scan SKU component that allows store clerks to scan the SKU of a product and immediately access product information and current stock quantity. After scanning, the clerk will be prompted to enter a stock amount to add or remove from the inventory. This will allow users to minimize the time used to manually do this process.
 
+## Intended Persons 
 
+S.I.T. is focused on allowing a small to medium business owner manage their inventory. Within a single app while also providing the flexibility to export, import and save content outside the app in various formats. 
 
+Within the app the ability to easily add, remove and change products in a thoughtful manner. Export and import CSV files and export PDF's for shopping lists is incredibly easy to do.
 
+This is mean to be run on a single Android device without having to setup complex management systems, deal with network VPN or any of the things done for more complex larger businesses. 

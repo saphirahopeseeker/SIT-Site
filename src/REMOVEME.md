@@ -2,14 +2,14 @@ Required Content
 1. Project Overview
 
     Vision statement << Initial Draft Done
-    Description of intended users << In Progress
-    Overview of major features
-    Team members and contributions
-    Specific technical skills gained by each team member
+    Description of intended users << Initial Draft Done
+    Overview of major features  << Initial Draft Done 
+    Team members and contributions << Waiting on Team Mates
+    Specific technical skills gained by each team member << Waiting till AFter Submission + Before end of Thursday
 
-2. Product Demonstration
+2. Product Demonstration << Waiting till after Wednesday
 
-    A screen recording demonstrating major features
+    A screen recording demonstrating major features 
     Clear walkthrough of primary user flows
     Demonstration should match the functionality described above
 
