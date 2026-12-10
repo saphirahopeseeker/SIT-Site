@@ -2,18 +2,7 @@
 
 > Presented by Kate
 
-<div style="text-align: center; margin: 20px 0;">
-  <iframe width="853" height="480"
-    src="https://www.youtube.com/embed/TB6_b9JMT30"
-    title="YouTube: Group Project WalkThrough"
-    frameborder="0"
-    allow="clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-    allowfullscreen>
-  </iframe>
-</div>
-<video width="100%">
-  <source src="./SIT.mp4" type="video/mp4">
-</video>
+<div style="padding:224.26% 0 0 0;position:relative;"><iframe src="https://player.vimeo.com/video/1254406280?h=7bcaff0f6f&amp;autopause=0&amp;player_id=0&amp;app_id=58479" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" style="position:absolute;top:0;left:0;width:100%;height:100%;" title="SIT"></iframe></div><script src="https://player.vimeo.com/api/player.js"></script>
 
 
 Features:
