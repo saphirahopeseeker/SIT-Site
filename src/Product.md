@@ -11,6 +11,9 @@
     allowfullscreen>
   </iframe>
 </div>
+<video width="100%">
+  <source src="./SIT.mp4" type="video/mp4">
+</video>
 
 
 Features:
